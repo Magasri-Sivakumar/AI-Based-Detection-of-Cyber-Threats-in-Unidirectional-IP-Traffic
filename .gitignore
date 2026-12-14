@@ -1,0 +1,13 @@
+# Maven / Java
+backend/target/
+backend/.mvn/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Logs, Env & OS
+.env
+*.log
+.DS_Store
+Thumbs.db
